@@ -1,0 +1,156 @@
+[
+  {
+    "id": "fisica-8vo",
+    "level": "Secundaria",
+    "grade": "8.º A y B",
+    "name": "Física",
+    "color": "#63e1d0",
+    "dark": "#08766a",
+    "desc": "Describe y explica el movimiento mediante modelos, mediciones y experimentos.",
+    "units": [
+      {
+        "id": "fundamentos",
+        "name": "Fundamentos de física",
+        "order": 10
+      },
+      {
+        "id": "movimiento",
+        "name": "Movimiento y sistemas de referencia",
+        "order": 20
+      },
+      {
+        "id": "rapidez-velocidad-aceleracion",
+        "name": "Rapidez, velocidad y aceleración",
+        "order": 30
+      },
+      {
+        "id": "mru",
+        "name": "Movimiento rectilíneo uniforme",
+        "order": 40
+      },
+      {
+        "id": "mrua",
+        "name": "Movimiento rectilíneo uniformemente acelerado",
+        "order": 50
+      }
+    ]
+  },
+  {
+    "id": "matematicas-9no",
+    "level": "Secundaria",
+    "grade": "9.º",
+    "name": "Matemáticas",
+    "color": "#8abaff",
+    "dark": "#245aa4",
+    "desc": "Construye el razonamiento algebraico y conecta expresiones, ecuaciones y gráficas.",
+    "units": [
+      {
+        "id": "fundamentos",
+        "name": "Fundamentos algebraicos",
+        "order": 10
+      },
+      {
+        "id": "productos-notables",
+        "name": "Productos notables",
+        "order": 20
+      },
+      {
+        "id": "factorizacion",
+        "name": "Factorización",
+        "order": 30
+      },
+      {
+        "id": "ecuaciones-cuadraticas",
+        "name": "Ecuaciones cuadráticas",
+        "order": 40
+      },
+      {
+        "id": "formula-general",
+        "name": "Fórmula general y discriminante",
+        "order": 50
+      }
+    ]
+  },
+  {
+    "id": "fisica-11vo",
+    "level": "Bachillerato",
+    "grade": "11.º",
+    "name": "Física",
+    "color": "#c4b5fd",
+    "dark": "#6842a6",
+    "desc": "Comprende la cinemática con modelos, gráficas y simulaciones.",
+    "units": [
+      {
+        "id": "magnitudes",
+        "name": "Magnitudes y unidades",
+        "order": 10
+      },
+      {
+        "id": "cinematica",
+        "name": "Fundamentos de cinemática",
+        "order": 20
+      },
+      {
+        "id": "mru",
+        "name": "Movimiento rectilíneo uniforme",
+        "order": 30
+      },
+      {
+        "id": "mrua",
+        "name": "Movimiento rectilíneo uniformemente acelerado",
+        "order": 40
+      },
+      {
+        "id": "caida-libre",
+        "name": "Caída libre",
+        "order": 50
+      }
+    ]
+  },
+  {
+    "id": "calculo-12vo",
+    "level": "Bachillerato",
+    "grade": "12.º",
+    "name": "Cálculo diferencial",
+    "color": "#fcd477",
+    "dark": "#805600",
+    "desc": "Explora funciones, límites y razones de cambio desde una perspectiva visual.",
+    "units": [
+      {
+        "id": "fundamentos",
+        "name": "Fundamentos matemáticos",
+        "order": 10
+      },
+      {
+        "id": "funciones",
+        "name": "Funciones",
+        "order": 20
+      },
+      {
+        "id": "operaciones-funciones",
+        "name": "Operaciones con funciones",
+        "order": 30
+      },
+      {
+        "id": "funciones-inversas",
+        "name": "Funciones inversas",
+        "order": 40
+      },
+      {
+        "id": "limites",
+        "name": "Límites",
+        "order": 50
+      },
+      {
+        "id": "continuidad",
+        "name": "Continuidad",
+        "order": 60
+      },
+      {
+        "id": "derivadas",
+        "name": "Derivadas",
+        "order": 70
+      }
+    ]
+  }
+]

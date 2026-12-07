@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{"courses":{{ site.data.cursos | jsonify }},"files":[{% assign sep = '' %}{% assign items = site.static_files | sort: 'path' %}{% for file in items %}{% assign ext = file.extname | downcase %}{% if ext == '.html' and file.name != 'index.html' and file.path != '/Limites_TV_v3.html' and file.path != '/docente.html' %}{{ sep }}{{ file.path | jsonify }}{% assign sep = ',' %}{% endif %}{% endfor %}],"build":{{ site.time | date_to_xmlschema | jsonify }}}
